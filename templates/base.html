@@ -1,0 +1,82 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ cfg.name }} • Portfolio</title>
+    <meta name="description" content="{{ cfg.tagline }}">
+    <link rel="icon" href="{{ url_for('static', filename='images/favicon.png') }}">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+      .glass { backdrop-filter: blur(10px); background: rgba(255,255,255,0.08); }
+      .card { border-radius: 1rem; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
+      .btn { border-radius: 9999px; padding: .6rem 1rem; }
+      .chip { border-radius: 9999px; padding: .15rem .6rem; font-size: .8rem; }
+      .section { scroll-margin-top: 100px; }
+      .gradient { background: linear-gradient(135deg, #111827, #1f2937, #0f172a); }
+    </style>
+  </head>
+  <body class="min-h-screen gradient text-gray-100">
+    <header class="sticky top-0 z-50 bg-black/30 glass">
+      <nav class="max-w-6xl mx-auto flex items-center justify-between p-4">
+        <a href="{{ url_for('home') }}" class="flex items-center gap-3">
+          <img src="{{ url_for('static', filename='images/avatar.png') }}" class="w-9 h-9 rounded-full ring-2 ring-white/10" alt="avatar">
+          <span class="font-semibold">{{ cfg.name }}</span>
+        </a>
+        <ul class="hidden md:flex items-center gap-6 text-sm">
+          <li><a class="hover:underline" href="{{ url_for('home') }}#about">About</a></li>
+          <li><a class="hover:underline" href="{{ url_for('projects') }}">Projects</a></li>
+          <li><a class="hover:underline" href="{{ url_for('certifications') }}">Certifications</a></li>
+          <li><a class="hover:underline" href="{{ url_for('achievements') }}">Achievements</a></li>
+          <li><a class="hover:underline" href="{{ url_for('contact') }}">Contact</a></li>
+        </ul>
+        <div class="flex items-center gap-3">
+          {% if cfg.resume_file %}
+          <a href="{{ url_for('resume') }}" class="btn bg-white text-black hover:bg-gray-100"><i class="fa-solid fa-file-arrow-down mr-2"></i>Resume</a>
+          {% endif %}
+          <button id="menuBtn" class="md:hidden p-2 rounded-lg bg-white/10"><i class="fa-solid fa-bars"></i></button>
+        </div>
+      </nav>
+      <div id="mobileMenu" class="md:hidden hidden px-4 pb-4">
+        <a class="block py-2" href="{{ url_for('home') }}#about">About</a>
+        <a class="block py-2" href="{{ url_for('projects') }}">Projects</a>
+        <a class="block py-2" href="{{ url_for('certifications') }}">Certifications</a>
+        <a class="block py-2" href="{{ url_for('achievements') }}">Achievements</a>
+        <a class="block py-2" href="{{ url_for('contact') }}">Contact</a>
+      </div>
+    </header>
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        <div class="max-w-3xl mx-auto mt-4">
+          {% for category, message in messages %}
+            <div class="p-3 my-2 card {{ 'bg-green-600/20' if category=='success' else 'bg-red-600/20' }}">{{ message }}</div>
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% endwith %}
+
+    {% block content %}{% endblock %}
+
+    <footer class="mt-20 border-t border-white/10">
+      <div class="max-w-6xl mx-auto p-6 text-sm text-gray-400 flex flex-col md:flex-row items-center justify-between gap-3">
+        <p>© {{ year }} {{ cfg.name }} — All rights reserved.</p>
+        <div class="flex gap-4">
+          {% if cfg.links.github %}<a class="hover:text-white" href="{{ cfg.links.github }}" target="_blank"><i class="fa-brands fa-github"></i></a>{% endif %}
+          {% if cfg.links.leetcode %}<a class="hover:text-white" href="{{ cfg.links.leetcode }}" target="_blank"><i class="fa-solid fa-code"></i></a>{% endif %}
+          {% if cfg.links.linkedin %}<a class="hover:text-white" href="{{ cfg.links.linkedin }}" target="_blank"><i class="fa-brands fa-linkedin"></i></a>{% endif %}
+          {% if cfg.links.email %}<a class="hover:text-white" href="mailto:{{ cfg.links.email }}"><i class="fa-solid fa-envelope"></i></a>{% endif %}
+          {% if cfg.links.phone %}<a class="hover:text-white" href="tel:{{ cfg.links.phone }}"><i class="fa-solid fa-phone"></i></a>{% endif %}
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const btn = document.getElementById('menuBtn');
+      const menu = document.getElementById('mobileMenu');
+      if (btn) btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+    </script>
+  </body>
+</html>

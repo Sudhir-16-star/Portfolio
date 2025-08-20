@@ -1,0 +1,115 @@
+{
+  "name": "SUDHIR YADAV",
+  "tagline": "SDE @Coforge | Ex. SDE Intern @Dotpe | Problem Solver", 
+  "about": "I am a passionate Software Engineer with experience in building scalable systems, I enjoy designing data-driven solutions that solve real-world problems | 'Turning data into insights, code into solutions and ideas into reality' ",
+  "top_skills": [
+    "Python/C++/Bash scripting ",
+    "SQL",
+    "Pyspark",
+    "Kafka",
+    "AWS/Azure",
+    "Docker",
+    "Kubernetes",
+    "MongoDB",
+    "Jenkins",
+    "Grafana", 
+    "PowerBI",
+    "Git",
+    "Linux/Ubuntu"
+  ],
+  "links": {
+    "github": "https://github.com/Sudhir-16-star",
+    "leetcode": "https://leetcode.com/sudhir_15",
+    "linkedin": "https://www.linkedin.com/in/sudhir15",
+    "email": "yadavsudhir9198@gmail.com",
+    "phone": "+91-7005187797"
+  },
+  "resume_file": "",
+  "projects": [
+    {
+      "title": "Hotel Reservation System",
+      "description": "Hotel Reservation System 🛏️ This project is a simple and interactive hotel reservation system implemented in Java and MySQL. It allows you to manage hotel reservations, view current bookings, edit reservation details, and more. Perfect for small hotels and guesthouses .",
+      "tags": [
+        "Java",
+        "MySQL",
+        "JDBC",
+        "SQL-Server"
+      ],
+      "image": "",
+      "demo": "",
+      "source": "https://github.com/Sudhir-16-star/Hotel--Reservation-System"
+    },
+    {
+      "title": "Stock-Market-RealTime-Data-Analysis-Using-kafka",
+      "description": "Real-Time Stock Market Data Pipeline – Developed a real-time pipeline using Python to fetch live stock prices and publish to Apache Kafka on EC2. Stored streaming data in AWS S3, cataloged it with Glue Crawler & Glue Catalog, and queried in real time using Amazon Athena for analytics.",
+      "tags": [
+        "Python",
+        "Apache Kafka",
+        "AWS -EC2, S3, Athena, Glue Crawler, Glue Catalog"
+      ],
+      "image": "",
+      "demo": "",
+      "source": "https://github.com/Sudhir-16-star/Stock-Market-RealTime-Data-Analysis-Using-kafka"
+    },
+    {
+      "title": "Azure Cloud Data Engineering for BFSI",
+      "description": "Built an Azure-based pipeline to process historical and real-time BFSI data using Blob Storage, Data Factory, Event Hub, and Databricks. Stored structured data in SQL DB and unstructured data in Cosmos DB, enabling interactive analytics in Power BI for fraud detection and compliance.",
+      "tags": [
+        "Python",
+        "Pyspark",
+        "Jupyter Notebook",
+        "Kafka",
+        "JSON/CSV",
+        "SQL",
+        "Azue - Azure Blob Starage, ADF, DataBricks, EventHub, SQL-Database, CosmosDB",
+        "PowerBI"
+      ],
+      "image": "",
+      "demo": "",
+      "source": "https://github.com/Sudhir-16-star/Azure-Cloud-Data-Engineering-for-BFSI"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "SQL (Basics) Certificate",
+      "issuer": "HackerRank",
+      "date": "2024-05",
+      "summary": "Demonstrated foundational SQL skills including querying, filtering, and aggregations.",
+      "file": "",
+      "verify_url": "https://drive.google.com/file/d/1hpw4JVomHl5GaASRf2KYbjqVzMXvkrMS/view?usp=drive_link"
+    },
+    {
+      "title": "MongoDB for SQL Experts",
+      "issuer": "MongoDB University",
+      "date": "2025-08",
+      "summary": "Gained expertise in mapping SQL concepts to MongoDB, covering schema design, queries, aggregation framework, and performance tuning.",
+      "file": "",
+      "verify_url":"https://drive.google.com/file/d/12WKj07AH0hY4_BzqYuhmWOPWE5CUxTXh/view?usp=drive_link"
+    },
+    {
+      "title": "Introduction to C++",
+      "issuer": "Coding Ninjas",
+      "date": "2022-02",
+      "summary": "Learned foundational concepts of C++ including data types, control structures, functions, arrays, and object-oriented programming basics.",
+      "file": "",
+      "verify_url":"https://drive.google.com/file/d/1wGn8Eu48autLzyJsFbyyGRrxNMIFSLLo/view?usp=drive_link"
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Bronze Medal - Innovation & Research",
+      "when": "2023",
+      "details": "Awarded at GLBITM for innovative project work."
+    },
+    {
+      "title": "LeetCode 300+ problems",
+      "when": "2024",
+      "details": "Strengthened DSA and SQL and problem-solving skills."
+    },
+    {
+      "title": "Codekaze - June'23 Round 2 (AIR: 5387) - Coding Ninja",
+      "when": "2023",
+      "details": "Certificate of Achievement Codekaze."
+    }
+  ]
+}
